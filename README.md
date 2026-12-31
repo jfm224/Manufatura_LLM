@@ -1,4 +1,4 @@
-# Projeto de Triagem Técnica para Manufatura
+# ~~Projeto de Triagem Técnica para Manufatura~~
 
 Este projeto foi encerrado em dezembro de 2026 devido à uma plataforma de I.A. (modelo de inferência LLM), para maiores detalhes consulte:
 "Hermes-Agent" e MCP correspondentes ao FreeCAD /CAM/ CAPP.
