@@ -1,5 +1,8 @@
 # Projeto de Triagem Técnica para Manufatura
 
+Este projeto foi encerrado em dezembro de 2026 devido à uma plataforma de I.A. (modelo de inferência LLM), para maiores detalhes consulte:
+"Hermes-Agent" e MCP correspondentes ao FreeCAD /CAM/ CAPP.
+
 Este projeto permite automatizar a triagem de viabilidade técnica para processos como corte a laser,
 utilizando formulários web, análise de arquivos DXF e inferência semântica via OWL.
 Está dividido em três servidores jails: 
